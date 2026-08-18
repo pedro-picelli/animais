@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+  <body>
+    
+    <div class="container-fluid vh-100 d-flex" style="flex-direction: column;">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Animais</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="https://pt.wikipedia.org/wiki/Categoria:Listas_de_animais">Wikipidea</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Ir para...
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#aquaticos">Aquáticos</a></li>
+                        <li><a class="dropdown-item" href="#terrestres">Terrestres</a></li>
+                        <li><a class="dropdown-item" href="#aereos">Aéreos</a></li>
+                    </ul>
+                    </li>
+                </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <div class="container-fluid" style="flex: 1; overflow: auto;">
+
+            <div class="mb-5 d-flex" style="flex-direction: column; gap: 12px;">
+                <div class="container-xxl pt-5" id="aquaticos">
+                    <div class="d-flex align-items-center" style="gap: 16px;">
+                        <h1>Aquáticos:</h1>
+                        <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#staticBackdropAquaticos">Infos</button>
+                    </div>
+                    <hr class="mt-4 mb-4">
+
+                    <div class="d-flex justify-content-center" style="flex-direction: row; flex-wrap: wrap; gap: 12px;">
+
+                        <div class="card" style="width: 18rem;">
+                            <img src="./images/polvo.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Polvo</h5>
+                                <p class="card-text">Tem três corações e sangue azul. Além disso, consegue mudar a cor e a textura da pele para se camuflar.</p>
+                            </div>
+                        </div>
+                        <div class="card" style="width: 18rem;">
+                            <img src="./images/golfinho.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Golfinho</h5>
+                                <p class="card-text">Usa a ecolocalização para encontrar objetos e presas, emitindo sons e interpretando o eco que retorna.</p>
+                            </div>
+                        </div>
+                        <div class="card" style="width: 18rem;">
+                            <img src="./images/tartaruga-marinha.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Tartaruga Marinha</h5>
+                                <p class="card-text">Algumas espécies conseguem viajar milhares de quilômetros entre seus locais de alimentação e reprodução.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="container-xxl pt-5" id="terrestres">
+                    <div class="d-flex align-items-center" style="gap: 16px;">
+                        <h1>Terrestres:</h1>
+                        <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#staticBackdropTerrestres">Infos</button>
+                    </div>
+                    <hr class="mt-4 mb-4">
+
+                    <div class="d-flex justify-content-center" style="flex-direction: row; flex-wrap: wrap; gap: 12px;">
+
+                        <div class="card" style="width: 18rem;">
+                            <img src="./images/elefante.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Elefante</h5>
+                                <p class="card-text">Possui uma memória impressionante e consegue reconhecer outros indivíduos mesmo depois de muitos anos.</p>
+                            </div>
+                        </div>
+                        <div class="card" style="width: 18rem;">
+                            <img src="./images/leao.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Leão</h5>
+                                <p class="card-text">É o único felino que vive naturalmente em grupos sociais chamados alcateias.</p>
+                            </div>
+                        </div>
+                        <div class="card" style="width: 18rem;">
+                            <img src="./images/guepardo.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Guepardo</h5>
+                                <p class="card-text">É o animal terrestre mais rápido do mundo, podendo atingir cerca de 100 km/h em curtas distâncias.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                
+
+
+                <div class="container-xxl pt-5" id="aereos">
+                    
+                    <div class="d-flex align-items-center" style="gap: 16px;">
+                        <h1>Aéreos:</h1>
+                        <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#staticBackdropAereos">Infos</button>
+                    </div>
+
+                    <hr class="mt-4 mb-4">
+
+                    <div class="d-flex justify-content-center" style="flex-direction: row; flex-wrap: wrap; gap: 12px;">
+
+                        <div class="card" style="width: 18rem;">
+                            <img src="./images/aguia.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Águia</h5>
+                                <p class="card-text">Possui uma visão extremamente aguçada e consegue enxergar presas a grandes distâncias.</p>
+                            </div>
+                        </div>
+                        <div class="card" style="width: 18rem;">
+                            <img src="./images/coruja.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Coruja</h5>
+                                <p class="card-text">Consegue girar a cabeça em até aproximadamente 270°, graças a adaptações especiais no pescoço e no sistema circulatório.</p>
+                            </div>
+                        </div>
+                        <div class="card" style="width: 18rem;">
+                            <img src="./images/morcego.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Morcego</h5>
+                                <p class="card-text">É o único mamífero capaz de realizar voo verdadeiro e sustentado. Muitas espécies usam ecolocalização para se orientar.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        
+        <div class="modal fade" id="staticBackdropAquaticos" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="staticBackdropLabel">Animais Aquáticos</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>
+                            Animais aquáticos são aqueles que vivem principalmente em ambientes com água, como oceanos, rios, lagos e mares. Eles possuem características adaptadas para sobreviver nesses ambientes, como nadadeiras, corpos hidrodinâmicos ou estruturas que permitem respirar debaixo d’água. Alguns exemplos são peixes, golfinhos, tubarões, polvos e tartarugas-marinhas.
+                        </p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="modal fade" id="staticBackdropTerrestres" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="staticBackdropLabel">Terrestres</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>
+                            Animais terrestres são aqueles que vivem principalmente em ambientes terrestres, como florestas, desertos, campos e montanhas. Eles possuem adaptações para se locomover, respirar e encontrar alimento fora da água. Entre eles estão elefantes, leões, girafas, cavalos e formigas.
+                        </p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="modal fade" id="staticBackdropAereos" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="staticBackdropLabel">Aéreos</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>
+                            Animais aéreos são aqueles que possuem características que permitem se deslocar pelo ar, principalmente através do voo. A maioria é formada por aves e insetos, mas alguns mamíferos, como os morcegos, também conseguem voar. Suas adaptações podem incluir asas, ossos leves e corpos adaptados para o deslocamento aéreo. Exemplos incluem águias, corujas, papagaios, beija-flores e morcegos.
+                        </p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
